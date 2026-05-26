@@ -3,12 +3,16 @@
     "version": ">= 19.1.0",
     "appVersionSource": "remote"
   },
+  
   "build": {
     "development": {
       "developmentClient": true,
       "distribution": "internal"
     },
     "preview": {
+      "ios": {
+        "simulator": true
+      },
       "distribution": "internal"
     },
     "production": {
@@ -18,4 +22,5 @@
   "submit": {
     "production": {}
   }
+
 }
